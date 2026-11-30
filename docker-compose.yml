@@ -1,6 +1,6 @@
 services:
   django:
-    build: .
+    build: Colon_galactico
     container_name: proyecto-scrum-django
     restart: unless-stopped
 
