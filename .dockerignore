@@ -1,0 +1,8 @@
+Colon_galactico/.venv/
+__pycache__/
+*.pyc
+.git/
+.idea/
+.vscode/
+.DS_Store
+.env

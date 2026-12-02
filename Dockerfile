@@ -9,10 +9,10 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY  Colon_galactico/introduccion .
+COPY  . .
 
 RUN mkdir -p /data
 
-EXPOSE 8000
+EXPOSE 8110
 
 CMD ["gunicorn", "scrum.wsgi:application", "--bind", "0.0.0.0:8000"]
