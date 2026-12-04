@@ -1,4 +1,6 @@
-Colon_galactico/.venv/
+.venv/
+Colon_galactico/
+*.sqlite3
 __pycache__/
 *.pyc
 .git/

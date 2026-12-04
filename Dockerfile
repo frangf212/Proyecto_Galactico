@@ -9,10 +9,10 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY  . .
+COPY . .
 
 RUN mkdir -p /data
 
-EXPOSE 8110
+EXPOSE 8000
 
-CMD ["gunicorn", "scrum.wsgi:application", "--bind", "0.0.0.0:8000"]
+CMD ["sh", "-c", "python manage.py migrate --noinput && gunicorn scrum.wsgi:application --bind 0.0.0.0:8000"]
